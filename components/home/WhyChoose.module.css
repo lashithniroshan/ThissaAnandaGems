@@ -1,0 +1,158 @@
+.section {
+  position: relative;
+  min-height: 1024px;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(245.12deg, rgb(25, 85, 40) 125.61%, rgb(11, 18, 41) 60.69%);
+}
+
+/* Both waves are vertically flipped in Figma (rotate 180deg + flip X) */
+.waveTop {
+  position: absolute;
+  top: -21.09%;
+  left: 0.33%;
+  width: 100%;
+  height: 73.82%;
+  max-width: none;
+  transform: scaleY(-1);
+  pointer-events: none;
+}
+
+.waveBottom {
+  position: absolute;
+  top: 73.05%;
+  left: -7.43%;
+  width: 109.31%;
+  height: 47.26%;
+  max-width: none;
+  pointer-events: none;
+}
+
+.glow {
+  position: absolute;
+  top: -56px;
+  left: calc(50% - 244px);
+  width: 488px;
+  height: 488px;
+  pointer-events: none;
+}
+
+.glowImg {
+  position: absolute;
+  inset: -116.39%;
+  width: 332.78%;
+  height: 332.78%;
+  max-width: none;
+}
+
+.inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 72px 80px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 264px);
+  justify-content: center;
+  gap: 16px;
+  margin-top: 48px;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 240px;
+  padding-top: 23px;
+  background: #070f22;
+  border: 1px solid #7f9bb7;
+  border-radius: 8px;
+  box-shadow: 0 6px 11px rgba(0, 0, 0, 0.18);
+}
+
+.icon {
+  width: 108px;
+  height: 102px;
+}
+
+.label {
+  margin-top: 32px;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.quote {
+  position: relative;
+  width: 915px;
+  max-width: 100%;
+  margin-top: 40px;
+  padding-bottom: 48px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 600;
+  text-align: center;
+}
+
+.quote blockquote {
+  font-size: 32px;
+  line-height: 48px;
+}
+
+.mark {
+  font-size: 96px;
+  font-weight: 700;
+  line-height: 48px;
+  color: var(--lime);
+  vertical-align: -0.28em;
+}
+
+.gap {
+  font-size: 64px;
+  line-height: 48px;
+}
+
+.cite {
+  position: absolute;
+  top: 141px;
+  left: calc(50% - 284.5px);
+  transform: translateX(-50%);
+  font-family: var(--font-body);
+  font-style: normal;
+  font-size: 16px;
+  line-height: 48px;
+  font-weight: 600;
+  letter-spacing: 0.48px;
+  color: var(--lime-soft);
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+  .cards {
+    grid-template-columns: repeat(2, 264px);
+  }
+}
+
+@media (max-width: 640px) {
+  .cards {
+    grid-template-columns: minmax(0, 264px);
+  }
+
+  .quote blockquote {
+    font-size: 24px;
+    line-height: 36px;
+  }
+
+  .cite {
+    position: static;
+    transform: none;
+    margin-top: 24px;
+    line-height: 24px;
+  }
+}

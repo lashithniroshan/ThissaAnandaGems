@@ -1,0 +1,177 @@
+.section {
+  position: relative;
+  min-height: 864px;
+  overflow: hidden;
+  padding-block: 80px 136px;
+  background: linear-gradient(to bottom, #fff 34.135%, #f8fafc 72.782%);
+}
+
+.wave {
+  position: absolute;
+  top: 11.57%;
+  left: -7.43%;
+  width: 109.31%;
+  height: 56.02%;
+  max-width: none;
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 915px;
+}
+
+.lead {
+  font-size: 20px;
+  line-height: 32px;
+  color: var(--slate);
+}
+
+/* 1200 x 400 composition: step list, detail card (right) and the gem overlapping the card's left edge */
+.stage {
+  position: relative;
+  height: 400px;
+  margin-top: 80px;
+}
+
+.steps {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding-left: 25px;
+  list-style: none;
+  font-size: 22px;
+  line-height: 24px;
+  color: var(--navy);
+}
+
+.steps::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  background: #a2a9af;
+}
+
+.active {
+  font-weight: 700;
+  color: var(--green);
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  text-underline-position: from-font;
+}
+
+.card {
+  position: absolute;
+  top: 0;
+  left: 520px;
+  width: 680px;
+  height: 400px;
+  background: #fff;
+  border: 1px solid #dce5ef;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.number {
+  position: absolute;
+  top: 23px;
+  right: 23px;
+  width: 80px;
+  font-size: 48px;
+  line-height: 64px;
+  font-weight: 700;
+  text-align: right;
+  color: #e2e8f2;
+}
+
+.copy {
+  position: absolute;
+  top: 79px;
+  left: 217px;
+  width: 408px;
+  font-size: 20px;
+  line-height: 40px;
+  color: var(--slate);
+}
+
+.copy strong {
+  font-weight: 700;
+}
+
+.gem {
+  position: absolute;
+  top: 0;
+  left: 320px;
+  width: 400px;
+  height: 400px;
+}
+
+@media (max-width: 1260px) {
+  .stage {
+    zoom: 0.8;
+  }
+}
+
+@media (max-width: 1000px) {
+  .stage {
+    zoom: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    height: auto;
+  }
+
+  .steps,
+  .card,
+  .gem {
+    position: static;
+  }
+
+  .steps {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px 32px;
+    padding-left: 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #a2a9af;
+  }
+
+  .steps::before {
+    display: none;
+  }
+
+  .gem {
+    align-self: center;
+    order: 1;
+    max-width: 100%;
+  }
+
+  .card {
+    order: 2;
+    width: 100%;
+    height: auto;
+    padding: 72px 24px 32px;
+  }
+
+  .number {
+    top: 12px;
+    right: 24px;
+  }
+
+  .copy {
+    position: static;
+    width: auto;
+  }
+}

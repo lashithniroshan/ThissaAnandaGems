@@ -1,0 +1,93 @@
+.banner {
+  position: relative;
+  min-height: 464px;
+  overflow: hidden;
+  background: var(--banner);
+  color: #fff;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  width: calc(100% - 48px);
+  margin-inline: auto;
+  padding-block: 80px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 16px;
+  line-height: 32px;
+  font-weight: 600;
+  letter-spacing: 1.28px;
+  text-transform: uppercase;
+}
+
+.title {
+  margin-top: 24px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+}
+
+.body {
+  margin-top: 24px;
+  font-size: 18px;
+  line-height: 32px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+/* 488px glow with the artwork bleeding 116.39% beyond each edge, as in Figma */
+.glow {
+  position: absolute;
+  width: 488px;
+  height: 488px;
+  pointer-events: none;
+}
+
+.glowImg {
+  position: absolute;
+  inset: -116.39%;
+  width: 332.78%;
+  height: 332.78%;
+  max-width: none;
+}
+
+.top-right {
+  top: -304px;
+  left: calc(50% + 357px);
+}
+
+.bottom-left {
+  bottom: -344px;
+  left: 0;
+}
+
+.bottom-center {
+  bottom: -344px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 700px) {
+  .title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .body {
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+}

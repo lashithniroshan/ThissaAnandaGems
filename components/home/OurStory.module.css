@@ -1,0 +1,68 @@
+.section {
+  position: relative;
+  padding: 80px 0 254px;
+  overflow: hidden;
+}
+
+/* Decorative wave band (414px below the section top, ~400px tall) */
+.wave {
+  position: absolute;
+  top: 414px;
+  left: -0.56%;
+  width: 101.12%;
+  height: 399px;
+  max-width: none;
+  pointer-events: none;
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 600px 496px;
+  justify-content: space-between;
+  align-items: start;
+  gap: 48px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-top: 32px;
+}
+
+.accent {
+  color: var(--green);
+}
+
+.body {
+  font-size: 20px;
+  line-height: 32px;
+  color: var(--slate);
+}
+
+.photo {
+  position: relative;
+  height: 560px;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+@media (max-width: 1100px) {
+  .section {
+    padding-bottom: 120px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo {
+    order: -1;
+    height: 420px;
+  }
+
+  .text {
+    padding-top: 0;
+  }
+}

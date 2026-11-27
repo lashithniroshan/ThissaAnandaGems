@@ -1,0 +1,43 @@
+.tabs {
+  display: inline-flex;
+  gap: 8px;
+  margin-top: 48px;
+  padding: 8px 15px;
+  background: #fff;
+  border: 1px solid #000;
+  border-radius: 64px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 183px;
+  padding: 20px 24px;
+  border-radius: 64px;
+  font-family: var(--font-body);
+  font-size: 20px;
+  line-height: 32px;
+  font-weight: 400;
+  color: var(--navy);
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.tab:focus-visible {
+  outline: 2px solid var(--lime);
+  outline-offset: 2px;
+}
+
+.selected {
+  background: var(--navy);
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .tab {
+    width: auto;
+    padding: 16px 18px;
+    font-size: 16px;
+  }
+}

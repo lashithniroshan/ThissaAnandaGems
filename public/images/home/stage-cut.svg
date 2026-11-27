@@ -1,0 +1,31 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="120" height="90" viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="2-cut-gem 2" clip-path="url(#clip0_0_4915)">
+<g id="Vector" filter="url(#filter0_f_0_4915)">
+<path d="M60 87.9C69.9411 87.9 78 86.6912 78 85.2C78 83.7088 69.9411 82.5 60 82.5C50.0589 82.5 42 83.7088 42 85.2C42 86.6912 50.0589 87.9 60 87.9Z" fill="#3B6CFF" fill-opacity="0.28"/>
+</g>
+<g id="Group">
+<path id="Vector_2" d="M37.5 21H82.5L75.6 16.2H44.4L37.5 21Z" fill="#2C58BE" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+<path id="Vector_3" d="M15 39L37.5 21V39H15Z" fill="#3055C2" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+<path id="Vector_4" d="M37.5 21H60L37.5 39V21Z" fill="#27479C" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+<path id="Vector_5" d="M60 21V39H37.5L60 21Z" fill="#2B51AE" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+<path id="Vector_6" d="M60 21L82.5 39H60V21Z" fill="#214188" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+<path id="Vector_7" d="M60 21H82.5V39L60 21Z" fill="#264B99" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+<path id="Vector_8" d="M82.5 21L105 39H82.5V21Z" fill="#1C3A73" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+<path id="Vector_9" d="M15 39H37.5L60 78.6L15 39Z" fill="#26459B" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+<path id="Vector_10" d="M37.5 39H60V78.6L37.5 39Z" fill="#1D3674" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+<path id="Vector_11" d="M60 39H82.5L60 78.6V39Z" fill="#1F3D7F" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+<path id="Vector_12" d="M82.5 39H105L60 78.6L82.5 39Z" fill="#162C59" stroke-width="0.9" stroke-linejoin="round" stroke="#8EA8E6" stroke-opacity="0.35"/>
+</g>
+<path id="Vector_13" d="M15 39H105" stroke-width="2" stroke="#7F9AE0" stroke-opacity="0.5"/>
+</g>
+<defs>
+<filter id="filter0_f_0_4915" x="30" y="70.5" width="60" height="29.4" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="6" result="effect1_foregroundBlur_0_4915"/>
+</filter>
+<clipPath id="clip0_0_4915">
+<rect width="120" height="90" fill="white"/>
+</clipPath>
+</defs>
+</svg>

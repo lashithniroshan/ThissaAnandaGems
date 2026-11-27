@@ -1,0 +1,104 @@
+.map {
+  position: relative;
+  width: 505px;
+  max-width: 100%;
+  height: 800px;
+  overflow: hidden;
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+
+.outline {
+  position: absolute;
+  inset: 7.35% 12.45% 6.34% 13.44%;
+}
+
+.bleed {
+  position: absolute;
+}
+
+.pin {
+  position: absolute;
+}
+
+/* Ripple that expands from the pin's foot, then fades (4.9s loop, same as the Figma timeline) */
+.ripple {
+  position: absolute;
+  top: 88.51%;
+  left: 31.25%;
+  width: 37.5%;
+  height: 11.49%;
+  opacity: 0.8;
+  transform-origin: 0 0;
+  animation: ripple 4.9s linear infinite;
+  will-change: transform, opacity;
+}
+
+.pinBody {
+  position: absolute;
+  inset: 0 0 5.75% 0;
+  animation: bounce 4.9s linear infinite;
+  will-change: transform;
+}
+
+.pinBleed {
+  position: absolute;
+  inset: -3.18% -4.07%;
+}
+
+.label {
+  position: absolute;
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: normal;
+  color: #070f22;
+  white-space: nowrap;
+}
+
+@keyframes ripple {
+  0% {
+    opacity: 0.8;
+    transform: translate(0, 0) scale(1, 1);
+  }
+  36.73%,
+  100% {
+    opacity: 0;
+    transform: translate(-150%, -130%) scale(4, 3.6);
+  }
+}
+
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  2.04% { transform: translateY(-4.695px); }
+  4.08% { transform: translateY(-7.48px); }
+  6.12% { transform: translateY(-8.965px); }
+  8.16% { transform: translateY(-9.7px); }
+  10.2% { transform: translateY(-9.979px); }
+  11.02% { transform: translateY(-10px); }
+  12.24% { transform: translateY(-6.947px); }
+  14.29% { transform: translateY(-3.437px); }
+  16.33% { transform: translateY(-1.516px); }
+  18.37% { transform: translateY(-0.527px); }
+  20.41% { transform: translateY(-0.09px); }
+  22.04%,
+  100% { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ripple,
+  .pinBody {
+    animation: none;
+  }
+
+  .ripple {
+    opacity: 0;
+  }
+}

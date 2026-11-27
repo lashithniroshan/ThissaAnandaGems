@@ -1,0 +1,21 @@
+.section {
+  padding-block: 104px 136px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 568px 568px;
+  justify-content: space-between;
+  align-items: start;
+  gap: 48px;
+}
+
+.card {
+  min-height: 600px;
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,157 @@
+.footer {
+  background: var(--dark);
+  color: #fff;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 368px;
+  padding-top: 64px;
+  padding-bottom: 32px;
+}
+
+/* Column x-positions follow the design: 0, 443, 742, 1031 within the 1200px container */
+.cols {
+  display: grid;
+  grid-template-columns: 443px 299px 289px 169px;
+  align-items: start;
+}
+
+.brandCol {
+  width: 384px;
+  max-width: 100%;
+  padding-top: 4px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  width: 44px;
+  height: 56px;
+  object-fit: cover;
+}
+
+.brandName {
+  font-family: var(--font-logo);
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.48px;
+  white-space: nowrap;
+}
+
+.about {
+  max-width: 358px;
+  margin-top: 16px;
+  font-size: 12px;
+  line-height: 19.5px;
+  color: var(--muted);
+}
+
+.social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  background: #f1f5f9;
+}
+
+.heading {
+  margin-bottom: 12px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--green);
+}
+
+.contactList,
+.navList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+}
+
+.contactList {
+  gap: 24px;
+  color: #fff;
+}
+
+.contactList li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navList {
+  color: var(--muted);
+}
+
+.navList a:hover,
+.contactList a:hover {
+  color: var(--lime);
+}
+
+.locationName {
+  margin-bottom: 8px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+}
+
+.address {
+  font-style: normal;
+  font-size: 12px;
+  line-height: 19.5px;
+  color: var(--muted);
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 40px;
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.privacy {
+  font-family: var(--font-jakarta);
+}
+
+@media (max-width: 1100px) {
+  .cols {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cols {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

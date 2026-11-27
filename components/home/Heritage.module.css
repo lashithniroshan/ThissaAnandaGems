@@ -1,0 +1,129 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding: 144px 0 144px;
+}
+
+/* Decorative waves, positioned from the Figma frame (relative to this section) */
+.waveRight {
+  position: absolute;
+  top: 176px;
+  left: 54.17%;
+  width: 53.61%;
+  height: 408px;
+  max-width: none;
+  pointer-events: none;
+}
+
+.waveLeft {
+  position: absolute;
+  top: 984px;
+  left: 38.33%;
+  right: 53.33%;
+  height: 170px;
+  pointer-events: none;
+}
+
+.waveLeftImg {
+  position: absolute;
+  inset: -0.88% -1.25%;
+  width: 102.5%;
+  height: 101.76%;
+  max-width: none;
+}
+
+.inner {
+  position: relative;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  max-width: 915px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.lead {
+  font-size: 20px;
+  line-height: 32px;
+  color: var(--slate);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 496px 600px;
+  justify-content: space-between;
+  align-items: start;
+  margin-top: 152px;
+}
+
+.row + .row {
+  margin-top: 112px;
+}
+
+.reverse {
+  grid-template-columns: 600px 496px;
+}
+
+.photo {
+  position: relative;
+  height: 560px;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.cropImg {
+  position: absolute;
+  left: 0;
+  top: -1.19%;
+  width: 100%;
+  height: 118.1%;
+  max-width: none;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-top: 80px;
+}
+
+.body {
+  font-size: 20px;
+  line-height: 32px;
+  color: var(--slate);
+}
+
+.cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 104px;
+}
+
+@media (max-width: 1100px) {
+  .row,
+  .reverse {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-top: 80px;
+  }
+
+  .row + .row {
+    margin-top: 80px;
+  }
+
+  .reverse .photo {
+    order: -1;
+  }
+
+  .photo {
+    height: 420px;
+  }
+
+  .copy {
+    padding-top: 0;
+  }
+}

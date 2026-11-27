@@ -1,0 +1,72 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding-block: 80px;
+}
+
+/* Decorative wave: 400px band that bleeds slightly past both edges (52.78% / 12.5% insets in Figma) */
+.wave {
+  position: absolute;
+  left: -0.56%;
+  right: -0.56%;
+  top: 52.78%;
+  bottom: 12.5%;
+  width: 101.12%;
+  height: 34.72%;
+  max-width: none;
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 915px;
+}
+
+.lead {
+  font-size: 20px;
+  line-height: 32px;
+  color: var(--slate);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 576px 576px;
+  justify-content: space-between;
+  gap: 48px;
+  margin-top: 48px;
+}
+
+.map {
+  position: relative;
+  min-height: 600px;
+  overflow: hidden;
+  border: 1px solid #bbc7d3;
+  border-radius: 8px;
+}
+
+@media (max-width: 1260px) {
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .map {
+    min-height: 360px;
+  }
+
+  .lead {
+    font-size: 18px;
+    line-height: 30px;
+  }
+}
